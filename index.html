@@ -2,8 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>Dreams Income Calculator — Elite Interactive Compensation Suite</title>    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DREAMS Income Calculator | Business &amp; Residual Income</title>    
+
+    <meta name="description" content="Explore personal and team income scenarios with DREAMS calculators for Quantum Health 125, Group Health, R&amp;D tax credits and your Dream Nest Egg." />
+    <meta name="theme-color" content="#080f1b" />
+    <link rel="canonical" href="https://dbrincomecalc.com/" />
+    <link rel="icon" type="image/webp" href="/assets/dbr-logo.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DREAMS Income Calculator" />
+    <meta property="og:description" content="Build an illustrative view of your personal production and team income, in dark or light mode." />
+    <meta property="og:url" content="https://dbrincomecalc.com/" />
+    <meta property="og:site_name" content="Dreams Business Resources" />
+    <meta property="og:image" content="https://dbrincomecalc.com/assets/income-hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (() => {
+        let theme = 'dark';
+        try { const saved = localStorage.getItem('dbr-income-theme'); if (saved === 'light' || saved === 'dark') theme = saved; } catch (_) {}
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.classList.toggle('dark', theme === 'dark');
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
@@ -17,7 +37,8 @@
     </style>
     <script type="module" crossorigin src="/assets/index-DWpFp0Zl.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-T432YZEk.css">
-    <script src="/__manus__/debug-collector.js" defer></script>
+    <link rel="stylesheet" href="/assets/dbr-refresh.css?v=20261215-1" />
+    <script src="/assets/dbr-refresh.js?v=20261215-1" defer></script>
   </head>
   <body class="dark">
     <script id="manus-runtime">window.__MANUS_HOST_DEV__ = false;
@@ -81,6 +102,7 @@ Error generating stack: `+l.message+`
 </script>
 
     <div id="root"></div>
+    <noscript><p>DREAMS Income Calculator: enable JavaScript to calculate illustrative income scenarios for Quantum Health 125, Group Health, R&amp;D Tax Credits and Dream Nest Egg. Estimates are not guaranteed income. <a href="/Dreams_Income_Calculator_ENHANCED.xlsx">Download the Excel calculator</a>.</p></noscript>
     <script
       defer
       src="https://manus-analytics.com/umami"
