@@ -1,0 +1,38 @@
+/* Distinct section colors, limited to the calculator navigation. */
+#root .dbr-nav [data-calculator="quantum"] { --tab-color: #58ddc3; }
+#root .dbr-nav [data-calculator="group-health"] { --tab-color: #8ec6ff; }
+#root .dbr-nav [data-calculator="rd"] { --tab-color: #c7a5ff; }
+#root .dbr-nav [data-calculator="nest-egg"] { --tab-color: #ffb581; }
+#root .dbr-nav [data-calculator="guidelines"] { --tab-color: #efd084; }
+#root .dbr-nav [data-calculator="statistics"] { --tab-color: #f3a6c2; }
+html[data-theme="light"] #root .dbr-nav [data-calculator="quantum"] { --tab-color: #086b60; }
+html[data-theme="light"] #root .dbr-nav [data-calculator="group-health"] { --tab-color: #215e94; }
+html[data-theme="light"] #root .dbr-nav [data-calculator="rd"] { --tab-color: #694399; }
+html[data-theme="light"] #root .dbr-nav [data-calculator="nest-egg"] { --tab-color: #93430b; }
+html[data-theme="light"] #root .dbr-nav [data-calculator="guidelines"] { --tab-color: #75580d; }
+html[data-theme="light"] #root .dbr-nav [data-calculator="statistics"] { --tab-color: #9b3058; }
+#root .dbr-nav button[data-calculator] {
+  color: var(--tab-color) !important;
+  background: color-mix(in srgb, var(--tab-color) 8%, var(--dbr-surface)) !important;
+  border: 1px solid color-mix(in srgb, var(--tab-color) 26%, var(--dbr-line));
+  transition: box-shadow .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
+}
+#root .dbr-nav button[data-calculator] svg { color: var(--tab-color) !important; }
+#root .dbr-nav button[data-calculator][aria-current="page"] {
+  color: var(--tab-color) !important;
+  background: color-mix(in srgb, var(--tab-color) 15%, var(--dbr-surface)) !important;
+  border-color: var(--tab-color);
+  box-shadow: inset 0 -2px var(--tab-color), 0 2px 9px color-mix(in srgb, var(--tab-color) 12%, transparent);
+}
+#root .dbr-nav button[data-calculator]:hover {
+  background: color-mix(in srgb, var(--tab-color) 12%, var(--dbr-surface)) !important;
+  border-color: var(--tab-color);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--tab-color) 12%, transparent), 0 4px 16px color-mix(in srgb, var(--tab-color) 18%, transparent);
+  transform: translateY(-1px);
+}
+#root .dbr-nav button[data-calculator]:focus-visible {
+  outline-color: var(--tab-color) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #root .dbr-nav button[data-calculator] { transition: none; transform: none; }
+}
